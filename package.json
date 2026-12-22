@@ -1,0 +1,1 @@
+{"description":"World News Live - real world news, updated every minute","engines":{"node":">=18"},"main":"server.js","name":"world-news-live","scripts":{"start":"node server.js"},"version":"1.0.0"}
